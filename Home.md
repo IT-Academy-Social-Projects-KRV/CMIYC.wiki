@@ -1,6 +1,6 @@
 # First sprint
 ## UI:
-### * Yaroslav Malyarskyy
+* Yaroslav Malyarskyy
 ### * Oleh
 ### * Pavel
 ### * Lera
