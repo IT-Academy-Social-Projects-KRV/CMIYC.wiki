@@ -1,17 +1,21 @@
 # First sprint
 ## UI:
-* Yaroslav Malyarskyy
-* Oleh
-* Pavel
-* Lera
-* Tetyana
+### * Yaroslav Malyarskyy
+### * Oleh
+### * Pavel
+### * Lera
+### * Tetyana
 
 ## Database:
-* Vitaliy K
-* ?
-* Igor
+### * Vitaliy K
+### * Lubomyr
 
 ## Auth:
-* Vitaliy K
-* ?
-* Igor
+### * Inna
+### * Vova
+### * Dima
+
+## Microservices:
+### * Roma
+### * Ayder
+### * Igor
