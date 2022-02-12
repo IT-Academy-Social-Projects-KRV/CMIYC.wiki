@@ -8,7 +8,7 @@
 
 ## Database:
 * Vitaliy K
-* Lubomyr
+* Liubomyr
 
 ## Auth:
 * Inna
