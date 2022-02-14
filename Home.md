@@ -11,7 +11,6 @@
 * Liubomyr
 
 ## Auth:
-* Inna
 * Vova
 * Dima
 
