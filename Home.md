@@ -3,7 +3,7 @@
 * Yaroslav Malyarskyy
 * Oleh
 * Pavel
-* Lera
+* Lera - MrGold6
 * Tetyana
 
 ## Database:
