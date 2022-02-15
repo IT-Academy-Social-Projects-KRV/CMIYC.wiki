@@ -11,7 +11,7 @@
 * Liubomyr
 
 ## Auth:
-* Vova
+* Vova - Camper689
 * Dima
 
 ## Microservices:
