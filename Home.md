@@ -17,4 +17,4 @@
 ## Microservices:
 * Roma
 * Ayder
-* Igor
+* Igor - ZX-pool
