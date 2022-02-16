@@ -15,6 +15,6 @@
 * Dima
 
 ## Microservices:
-* Roma
+* Roma - RomanTertychnyi
 * Ayder - Ajderka
 * Igor - ZX-pool
