@@ -1,18 +1,18 @@
 # First sprint
 ## UI:
 * Yaroslav Malyarskyy
-* Oleh
-* Pavel
+* Oleh - Gorbokonyk
+* Pavel Horishny
 * Lera - MrGold6
-* Tetyana
+* Tetyana - TetyanaYahodska
 
 ## Database:
-* Vitaliy K
-* Liubomyr
+* Vitaliy K - VKaschuk
+* Liubomyr - yarikfragik
 
 ## Auth:
 * Vova - Camper689
-* Dima
+* Dima - JohnnyMahoney
 
 ## Microservices:
 * Roma - RomanTertychnyi
