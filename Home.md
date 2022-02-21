@@ -6,15 +6,15 @@
 * Lera - MrGold6 -> Microservices
 * _**Tetyana - TetyanaYahodska**_
 
-## Database:
-* Vitaliy K - VKaschuk
+## Database + _Auth_:
+* Vitaliy K - VKaschuk 
 * Liubomyr - yarikfragik -> ui
 
 ## Auth:
 * _**Vova - Camper689**_
-* Dima - JohnnyMahoney
+* Dima - JohnnyMahoney -> Microservices
 
 ## Microservices:
-* Roma - RomanTertychnyi
-* Ayder - Ajderka
-* Igor - ZX-pool
+* Roma - RomanTertychnyi -> ui
+* Ayder - Ajderka -> Auth
+* _**Igor - ZX-pool**_
