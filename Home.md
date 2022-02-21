@@ -11,7 +11,7 @@
 * Liubomyr - yarikfragik
 
 ## Auth:
-* Vova - Camper689
+* _**Vova - Camper689**_
 * Dima - JohnnyMahoney
 
 ## Microservices:
