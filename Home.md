@@ -4,7 +4,7 @@
 * Oleh - Gorbokonyk
 * Pavel Horishny
 * Lera - MrGold6
-* _Tetyana - TetyanaYahodska_
+* _**Tetyana - TetyanaYahodska**_
 
 ## Database:
 * Vitaliy K - VKaschuk
