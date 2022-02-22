@@ -14,5 +14,5 @@
 ## Microservices:
 * Pavel Horishny
 * Dima - JohnnyMahoney
-* _**Igor - ZX-pool**_
+* **Igor - ZX-pool**
 * Lera - MrGold6
