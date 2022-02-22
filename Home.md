@@ -1,1 +1,2 @@
-inf
+Naming of branches:
+feature_numberOfTask_ShortNameOfTask_DeveloperName
