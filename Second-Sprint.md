@@ -1,6 +1,6 @@
 # Second sprint
 ## UI:
-* _**Yaroslav Malyarskyy**_
+* **Yaroslav Malyarskyy**
 * _**Oleh - Gorbokonyk**_
 * Liubomyr - yarikfragik
 * _**Tetyana - TetyanaYahodska**_
