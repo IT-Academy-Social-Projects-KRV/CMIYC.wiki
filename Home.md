@@ -1,2 +1,1 @@
-Naming of branches:
-feature_numberOfTask_ShortNameOfTask_DeveloperName
+**Naming of branches:** feature_numberOfTask_ShortNameOfTask_DeveloperName
