@@ -10,7 +10,7 @@
 * Vitaliy K - VKaschuk 
 * Ayder - Ajderka 
 * _**Vova - Camper689**_
-* _**Oleh - Gorbokonyk**_
+* Oleh - Gorbokonyk
 
 ## Microservices:
 * Pavel Horishny
