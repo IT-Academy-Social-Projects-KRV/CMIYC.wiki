@@ -1,7 +1,6 @@
 # Second sprint
 ## UI:
 * **Yaroslav Malyarskyy**
-
 * Liubomyr - yarikfragik
 * _**Tetyana - TetyanaYahodska**_
 * Roma - RomanTertychnyi 
