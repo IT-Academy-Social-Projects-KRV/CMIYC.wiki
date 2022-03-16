@@ -1,9 +1,9 @@
 # Second sprint
 ## UI:
 * **Yaroslav Malyarskyy**
-* Liubomyr - yarikfragik
 * _**Tetyana - TetyanaYahodska**_
-* Roma - RomanTertychnyi 
+* Roma - RomanTertychnyi
+* Oleh - Gorbokonyk
 
 ## Database + Auth:
 * Vitaliy K - VKaschuk 
