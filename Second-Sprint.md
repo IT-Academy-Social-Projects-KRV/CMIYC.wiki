@@ -2,11 +2,10 @@
 ## UI:
 * **Yaroslav Malyarskyy**
 * _**Tetyana - TetyanaYahodska**_
-* Roma - RomanTertychnyi
+* _Roma - RomanTertychnyi_
 * Oleh - Gorbokonyk
 
 ## Database + Auth:
-* Vitaliy K - VKaschuk 
 * Ayder - Ajderka 
 * _**Vova - Camper689**_
 * Oleh - Gorbokonyk
