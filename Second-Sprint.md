@@ -11,7 +11,7 @@
 * Oleh - Gorbokonyk
 
 ## Microservices:
-* Pavel Horishny
+* Pavel Horishny - PavelHorishny
 * Dima - JohnnyMahoney
 * **Igor - ZX-pool**
 * Lera - MrGold6
