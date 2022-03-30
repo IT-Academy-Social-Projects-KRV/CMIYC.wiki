@@ -1,17 +1,20 @@
 # Third sprint
 ## UI:
 * Vova - Camper689
+* Dima - JohnnyMahoney
+* Igor - ZX-pool
 
 ## Auth:
 * **Ayder - Ajderka**
+* Yaroslav Malyarskyy
+* Oleh - Gorbokonyk
 
 ## Microservices:
 * **Pavel Horishny - PavelHorishny**
-* **Dima - JohnnyMahoney**
 * **Lera - MrGold6**
+* Tetyana - TetyanaYahodska
+
 
 ## Need to move:
-* Yaroslav Malyarskyy
-* Tetyana - TetyanaYahodska
-* Oleh - Gorbokonyk
-* Igor - ZX-pool
+
+
