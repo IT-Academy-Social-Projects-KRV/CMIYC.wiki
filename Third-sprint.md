@@ -14,7 +14,3 @@
 * **Lera - MrGold6**
 * Tetyana - TetyanaYahodska
 
-
-## Need to move:
-
-
