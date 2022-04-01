@@ -46,6 +46,12 @@ Click **Add your review**.
 Firstly you should pull this branch to your local repository and run project. To copy name of branch click button with 2 rectangles.
 ![image](https://user-images.githubusercontent.com/75213424/161333657-15e81b23-d14b-4911-bfcd-3bbe4804de17.png)
 
+Commands to copy and run project:
+* `git checkout main `
+* `git pull`
+* `git checkout branch_name`
+* `run project`
+
 **Comment:**
 1. To comment some string of code, you should click **+**, add your comment and **Start a Review**.
 ![image](https://user-images.githubusercontent.com/75213424/161328582-bedfb85c-c97b-4fe1-83f6-897670602d51.png)
