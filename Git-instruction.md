@@ -27,7 +27,7 @@ _You mustn't close empty card._
 _Settings in the right part of Pull Request._
 
 When you create Pull Request you should add:
-*   reviewers - people who should check your code
+*   reviewers - people who should check your code (better 3)
 *   assignees - yourself
 *   labels - your team
 *   projects - our project
