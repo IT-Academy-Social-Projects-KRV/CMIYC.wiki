@@ -31,13 +31,13 @@ When you create Pull Request you should add:
 *   assignees - yourself
 *   labels - your team
 
-![image](https://user-images.githubusercontent.com/75213424/161324525-17d8ac4d-eb64-4d27-bc4f-191ef4864b28.png)
+![image](https://user-images.githubusercontent.com/75213424/161336559-d3ac0376-4d2f-4c88-bfac-3741e51e9019.png)
 
 After you created Pull Request you should add:
 * projects - our project
 * development - your card (issue)
 
-![image](https://user-images.githubusercontent.com/75213424/161324775-ccf89665-cbe2-4da0-9d4c-ebe7e97dbadb.png)
+![image](https://user-images.githubusercontent.com/75213424/161336589-a6509c4c-c886-43ac-b254-75b963dee444.png)
 
 ### How to review
 Click **Add your review**.
