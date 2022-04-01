@@ -30,18 +30,21 @@ When you create Pull Request you should add:
 *   reviewers - people who should check your code (better 3)
 *   assignees - yourself
 *   labels - your team
-*   projects - our project
 
 ![image](https://user-images.githubusercontent.com/75213424/161324525-17d8ac4d-eb64-4d27-bc4f-191ef4864b28.png)
 
 After you created Pull Request you should add:
+* projects - our project
 * development - your card (issue)
 
 ![image](https://user-images.githubusercontent.com/75213424/161324775-ccf89665-cbe2-4da0-9d4c-ebe7e97dbadb.png)
 
 ### How to review
-* Click **Add your review**.
+**Click **Add your review**.
 ![image](https://user-images.githubusercontent.com/75213424/161328530-43a89d6e-0993-4d73-97ae-d8da71bbf845.png)
+* Firstly you should pull this branch to your local repository and run project. To copy name of branch click button with 2 rectangles.
+![image](https://user-images.githubusercontent.com/75213424/161333657-15e81b23-d14b-4911-bfcd-3bbe4804de17.png)
+
 **Comment:**
 1. To comment some string of code, you should click **+**, add your comment and **Start a Review**.
 ![image](https://user-images.githubusercontent.com/75213424/161328582-bedfb85c-c97b-4fe1-83f6-897670602d51.png)
