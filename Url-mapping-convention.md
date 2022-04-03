@@ -1,4 +1,5 @@
-## General rules:
+## General rules
+
 1.1 If URI returns collection of resources:
 - **/users** - returns all users
 
@@ -13,7 +14,7 @@
 - /user-api
 - /product-api
 
-## Best practices:
+## Best practices
 
 2.1 Don't use verbs for methods that just returns resource. Use nouns instead. For example:
 - Instead of **/user-api/get-users** use **/user-api/users**
