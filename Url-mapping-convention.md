@@ -33,7 +33,7 @@
 - Use **/user-api** instead
 
 2.5 DO NOT use underscores **(_)** or uppercase letters:
-- **/user_management** - bad
+- **/user_api** - bad
 - **/userAPI** - wrong
 - **/user api** - ???
 
