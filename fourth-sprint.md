@@ -1,20 +1,20 @@
-# Third sprint
+# Fourth sprint
 ## UI:
-* Vova - Camper689
-* Dima - JohnnyMahoney
+* Pavel Horishny - PavelHorishny
+* Ayder - Ajderka
 
 
 ## Auth:
-* **Ayder - Ajderka**
-* Yaroslav Malyarskyy
+*  Oleh - Gorbokonyk
+* **Yaroslav Malyarskyy**
 
 
 ## Microservices:
-* **Pavel Horishny - PavelHorishny**
+*Vova - Camper689
 * **Lera - MrGold6**
-* Tetyana - TetyanaYahodska
+* **Tetyana - TetyanaYahodska**
 ## DevOps:
-* Igor - ZX-pool
-* Oleh - Gorbokonyk
+* **Igor - ZX-pool**
+* Dima - JohnnyMahoney
 
 
