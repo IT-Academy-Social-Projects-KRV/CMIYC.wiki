@@ -10,7 +10,7 @@
 
 
 ## Microservices:
-*Vova - Camper689
+* Vova - Camper689
 * **Lera - MrGold6**
 * **Tetyana - TetyanaYahodska**
 ## DevOps:
