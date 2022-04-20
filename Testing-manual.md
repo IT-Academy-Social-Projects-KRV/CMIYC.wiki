@@ -1,7 +1,7 @@
 * Naming of test classes: [NameOfTestingClass]Tests
 * Naming of methods: [Testing Method]_[Script]_[Expected behavior] - Sum_2Plus5_7Returned()
 
-## JUnit 5:
+## JUnit 5
 * Main annotations - https://junit.org/junit5/docs/current/user-guide/#writing-tests-annotations
 * Assertions - https://howtodoinjava.com/junit5/junit-5-assertions-examples/
 * Assumptions - https://howtodoinjava.com/junit5/junit-5-assumptions-examples/
