@@ -6,7 +6,9 @@
 * Assertions - https://howtodoinjava.com/junit5/junit-5-assertions-examples/
 * Assumptions - https://howtodoinjava.com/junit5/junit-5-assumptions-examples/
 
-Tutorial -https://habr.com/ru/post/590607/
+Tutorials:
+* Spring - https://spring.io/guides/gs/testing-web/
+* Habr - https://habr.com/ru/post/590607/
 
 ## Unit testing
 Main rules:
