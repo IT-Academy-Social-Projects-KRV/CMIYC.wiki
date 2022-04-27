@@ -1,4 +1,4 @@
-* Naming of test classes: [NameOfTestingClass][TypeOfTests]Tests - ConnectorConnectUnitTests
+* Naming of test classes: [NameOfTestingClass][TypeOfTests]Tests - SearchControllerUnitTests
 * Naming of methods: [Testing Method]_[Script]_[Expected behavior] - Sum_2Plus5_7Returned()
 
 ## JUnit 5
