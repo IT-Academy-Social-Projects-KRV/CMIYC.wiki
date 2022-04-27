@@ -9,6 +9,7 @@
 Tutorials:
 * Spring - https://spring.io/guides/gs/testing-web/
 * Habr - https://habr.com/ru/post/590607/
+* Mockito - https://www.javatpoint.com/methods-of-mockito
 
 ## Unit testing
 Main rules:
