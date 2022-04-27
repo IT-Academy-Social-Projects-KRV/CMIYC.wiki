@@ -21,4 +21,9 @@ You should do testing for:
 * Complex code without dependencies
 * Not very complex code with dependencies
 
+## Integration testing
+Test how your module works with other modules. You should start other modules to test this.
 
+Strategies:
+* "Big bang" - all modules are combined together, and then they are tested at once. Big risk of missing errors with a lot of modules .
+* "Incremental" -  only a few separate modules that are logically closely related to each other. Separate program into several modular "bundles".
