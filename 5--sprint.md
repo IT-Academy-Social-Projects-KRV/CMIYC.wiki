@@ -2,7 +2,7 @@
 ## UI:
 * **Pavel Horishny**
 * Igor - ZX-pool
-
+* Ayder - Ajderka
 
 ## Auth:
 * **Oleh - Gorbokonyk**
@@ -16,7 +16,3 @@
 
 ## DevOps:
 * Yaroslav Malyarskyy
-
-
-##
-* Ayder - Ajderka ???
