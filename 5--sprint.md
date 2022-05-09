@@ -6,7 +6,7 @@
 
 ## Auth:
 * **Oleh - Gorbokonyk**
-* Lera - MrGold6
+* Lera - MrGold6 -scrum master
 
 
 ## Microservices:
