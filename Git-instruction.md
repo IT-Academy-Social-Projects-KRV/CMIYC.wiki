@@ -34,7 +34,6 @@ When you create Pull Request you should add:
 ![image](https://user-images.githubusercontent.com/75213424/161336559-d3ac0376-4d2f-4c88-bfac-3741e51e9019.png)
 
 After you created Pull Request you should add:
-* projects - our project
 * development - your card (issue)
 
 ![image](https://user-images.githubusercontent.com/75213424/161336589-a6509c4c-c886-43ac-b254-75b963dee444.png)
